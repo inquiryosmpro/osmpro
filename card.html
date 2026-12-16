@@ -377,9 +377,9 @@
     <a href="https://osmpro.ca/#contact" target="_blank" class="btn btn-save">
       📋 Get a Free Quote Online
     </a>
-    <button type="button" class="btn btn-email" onclick="saveContact()">
+    <a href="/OSM-Pro-Contact.vcf" download="OSM-Pro-Contact.vcf" class="btn btn-email" id="saveBtn" type="text/vcard">
       <span class="btn-icon">💾</span> Save Contact
-    </button>
+    </a>
     <button type="button" id="shareBtn" class="btn btn-web" onclick="shareCard()">
       <span class="btn-icon">📤</span> Share
     </button>
@@ -461,6 +461,7 @@
 
 
 <script>
+/* Save Contact uses a real .vcf file so iPhone/Android open "Add Contact" directly */
 function saveContact(){
   var lines = [
     'BEGIN:VCARD',
