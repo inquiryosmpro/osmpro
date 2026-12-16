@@ -1,0 +1,31 @@
+/* OSM Pro readability + usability fixes */
+body,html{cursor:auto!important}a,button,select,label,summary,[onclick],.pkg-tab,.form-tab,.faq-q,.check-item,.hear-chip,.svc-more{cursor:pointer!important}
+.svc-panel h2{text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.svc-more{display:inline-flex;align-items:center;gap:.6rem;margin-top:.4rem;padding:.8rem 1.5rem;background:rgba(255,255,255,.95);color:#0c3a5c!important;font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;text-decoration:none;border:2px solid #fff;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:background .25s,color .25s,transform .25s;position:relative;z-index:5}
+.svc-more:hover{background:#0e7bc2;color:#fff!important;border-color:#0e7bc2;transform:translateY(-2px)}
+/* nav + accents on light backgrounds */
+nav .nav-right a:not(.nav-cta),nav.scrolled .nav-right a:not(.nav-cta){color:rgba(15,44,71,.8)!important}
+.nav-cta,.line-inner,.page-h1 em,h1 em,h2 em,.why-stat-num,.stat-num,.testi-stars,.testi-svc,.serve-card span,.why-point-num,.diff-num,.pkg-tier,.s-eyebrow{color:#0a67a3}
+.nav-cta{border-color:#0a67a3!important}
+.guarantee-section em,.cta-band em,.hero-dark em,.announce em,[class*=banner] strong{color:#7fd0ff!important}
+/* faint navy text -> readable */
+.why-stat-lbl,.stat-lbl,.testi-loc,.testi-note,.ci-note,.form-note,.form-box-sub,.faq-icon,.serve-card p,.why-point p,.pkg-desc,.hero-sub,.lbl,.hero-scroll-text,.loader-sub,.form-label,.check-item,.hear-chip{color:rgba(15,44,71,.78)!important}
+.pkg-card li.no,li.no{color:rgba(15,44,71,.6)!important}
+/* cream text left over on light sections */
+.values-section p,.diff-section p,.diff-inner p,.regions-section p,.mission-attr{color:rgba(15,44,71,.78)!important}
+.mission-attr{color:rgba(240,237,230,.8)!important}
+/* dark footer + ticker */
+footer a,.footer-links a,.footer-about a{color:rgba(240,237,230,.85)!important}
+footer a:hover{color:#7fd0ff!important}
+.footer-about,.footer-about p{color:rgba(240,237,230,.8)!important}
+.footer-copy{color:rgba(240,237,230,.65)!important}
+.footer-social a{color:#fff!important}
+.ticker-item{color:rgba(240,237,230,.9)!important}
+/* buttons on dark CTA band */
+.cta-band .mag-btn-outline,.cta-band .mag-btn-outline span{color:#fff!important;border-color:#fff!important}
+.cta-band .mag-btn-outline:hover,.cta-band .mag-btn-outline:hover span{color:#0c3a5c!important;background:#fff!important}
+.mag-btn-gold,.mag-btn-gold span{color:#fff!important}
+.guarantee-section .guarantee-emblem,.g-emblem{color:#fff}
+.mission-section .s-eyebrow,.guarantee-section .s-eyebrow,.cta-band .s-eyebrow,footer .s-eyebrow{color:#7fd0ff!important}
+.pkg-card [class*=price],.pkg-card [class*=quote],.pkg-card>div>span,.pkg-foot span,.pkg-card a:not(.pkg-btn-featured){color:#0a67a3}
+.pkg-card .featured a,.pkg-card.featured a,.pkg-card.popular a{color:#fff}
