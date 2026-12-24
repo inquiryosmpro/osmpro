@@ -63,6 +63,7 @@
 body{cursor:auto!important}
 </style>
 <link rel="stylesheet" href="/fixes.css">
+<link rel="stylesheet" href="/motion.css">
 </head>
 <body>
 
@@ -167,4 +168,5 @@ const pHero=document.querySelector('.page-hero-bg');if(pHero)window.addEventList
 /* CARD GLOW */
 function cardGlow(el,e){const r=el.getBoundingClientRect();el.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');el.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');}
 </script>
+<script src="/motion.js" defer></script>
 </body></html>
