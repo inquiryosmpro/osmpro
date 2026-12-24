@@ -24,6 +24,11 @@ function visit(el,depth){
   k.forEach(function(c){visit(c,depth+1)});
 }
 function init(){
+  var cards=document.querySelectorAll('#servicesTrack > .svc-panel');
+  cards.forEach(function(c,i){
+    if(i===0){add(c,{y:50,s:.97});return}
+    var left=(i%2===1);add(c,{x:left?-110:110,y:36,s:.92,d:((i-1)%2)*.12});
+  });
   var scope=document.querySelectorAll('section,main>div,footer');
   scope.forEach(function(sec){if(sec.closest(EX)&&!sec.matches('footer'))return;visit(sec,0)});
   // de-duplicate (nested) items
